@@ -1,0 +1,14 @@
+{
+ "backend": "ibm_fez",
+ "n": 3,
+ "shots_per_input": 1000,
+ "win": 0.82225,
+ "classical": 0.75,
+ "ideal_quantum": 0.8535533905932738,
+ "abort_limit": 0.801776695296637,
+ "accepted": true,
+ "wall_clock_s_submit_to_result": 9.577413558959961,
+ "quantum_usage_s": 4,
+ "assumed_device_kw": 25.0,
+ "attributed_energy_J": 100000.0
+}
